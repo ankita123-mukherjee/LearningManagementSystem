@@ -1,0 +1,19 @@
+target/
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
